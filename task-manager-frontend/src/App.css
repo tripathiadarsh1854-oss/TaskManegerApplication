@@ -1,0 +1,92 @@
+.App {
+  text-align: center;
+}
+
+.App-logo {
+  height: 40vmin;
+  pointer-events: none;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .App-logo {
+    animation: App-logo-spin infinite 20s linear;
+  }
+}
+
+.App-header {
+  background-color: #282c34;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-size: calc(10px + 2vmin);
+  color: white;
+}
+
+.App-link {
+  color: #61dafb;
+}
+
+@keyframes App-logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Global styles for the Task Manager */
+body {
+  margin: 0;
+  font-family: 'Roboto', sans-serif;
+}
+
+/* Container for modals */
+.MuiBox-root {
+  transition: all 0.3s ease-in-out;
+}
+
+/* Drawer styles for mobile */
+.MuiDrawer-paper {
+  background: linear-gradient(145deg, #2c2c3a, #3a3a3a);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4);
+}
+
+/* List item hover effect */
+.MuiListItem-root:hover {
+  background-color: rgba(100, 181, 246, 0.1);
+}
+
+/* Accordion styles */
+.MuiAccordion-root {
+  transition: all 0.3s ease;
+}
+
+.MuiAccordionSummary-root:hover {
+  background: rgba(100, 181, 246, 0.1);
+}
+
+/* Snackbar styles */
+.MuiSnackbar-root {
+  z-index: 2000;
+}
+
+/* Ensure buttons have consistent padding */
+.MuiButton-root {
+  padding: 8px 16px;
+}
+
+/* Responsive adjustments */
+@media (max-width: 600px) {
+  .MuiTypography-h4 {
+    font-size: 1.5rem;
+  }
+  .MuiTypography-h6 {
+    font-size: 1.1rem;
+  }
+  .MuiButton-root {
+    padding: 6px 12px;
+  }
+}
